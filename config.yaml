@@ -193,6 +193,30 @@ feeds:
     enabled: true
     refresh: "12h"
 
+  - name: 最小可读
+    url: "https://mvread.blog/feed"
+    category: 思想
+    enabled: true
+    refresh: "12h"
+
+  - name: BlogsClub
+    url: "https://www.blogsclub.org/feed.xml?sort=time"
+    category: 聚合
+    enabled: true
+    refresh: "12h"
+
+  - name: 十年之约
+    url: "https://www.foreverblog.cn/daily.xml"
+    category: 聚合
+    enabled: true
+    refresh: "12h"
+
+  - name: 阮一峰的网络日志
+    url: "http://feeds.feedburner.com/ruanyifeng"
+    category: 技术
+    enabled: true
+    refresh: "12h"
+
 
   # 示例：
   # - name: Example News

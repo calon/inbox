@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29T11:47:52Z",
+  "updated": "2026-12-29T21:56:55Z",
   "feeds": 33,
-  "success": 27,
-  "failed": 4,
+  "success": 28,
+  "failed": 3,
   "skipped": 2,
-  "articles": 855,
+  "articles": 801,
   "retention_days": 300
 }
